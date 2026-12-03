@@ -1,0 +1,62 @@
+/* ===== TEMA CYBER-LAB (hanya mengatur tampilan, tidak mengubah isi halaman) =====
+   Pasang SETELAH main.css. Ubah warna cukup di bagian :root di bawah ini. */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap');
+:root{--t-bg:#060d1c;--t-bg2:#0a1830;--t-card:#0d1b33;--t-tx:#dbe8ff;--t-mu:#8aa0bf;--t-ac:#00d4ff;--t-a2:#a855f7;--t-bd:#1c3558}
+html{scroll-behavior:smooth}
+body{background:var(--t-bg);background-image:linear-gradient(rgba(0,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.05) 1px,transparent 1px);background-size:44px 44px;background-attachment:fixed;color:var(--t-tx);font-family:'Rajdhani',system-ui,sans-serif;font-weight:500;font-size:1.1rem}
+h1,h2,h3,h4,h5,h6{font-family:'Orbitron',system-ui,sans-serif;letter-spacing:.5px;color:#fff}
+h2,.main-biru h2{color:var(--t-ac);font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:1.15rem}
+::selection{background:var(--t-ac);color:#031022}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#050c1a}::-webkit-scrollbar-thumb{background:linear-gradient(var(--t-ac),var(--t-a2));border-radius:8px}
+
+/* bar media sosial */
+.medsos{background:#030812;border-bottom:1px solid var(--t-bd)}
+.medsos ul li{font-size:1.15rem}
+.medsos ul li a{color:var(--t-ac)}
+.medsos ul li a:hover{color:var(--t-a2)}
+
+/* menu navigasi */
+.main-nav,.navbar.scrolled{background:rgba(6,13,28,.93)!important;backdrop-filter:blur(8px);border-bottom:2px solid var(--t-ac);box-shadow:0 6px 28px -12px var(--t-ac)}
+.main-nav h1,.navbar.scrolled h1{font-size:1.35rem;margin:0;letter-spacing:3px;color:inherit}
+.main-nav h1 a{background:linear-gradient(90deg,var(--t-ac),var(--t-a2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.main-nav .nav-link,.navbar.scrolled a.nav-link{color:#cfe3ff!important;font-weight:700;letter-spacing:1px;position:relative}
+.main-nav .nav-link:hover,.main-nav .nav-link.active,.navbar.scrolled a.nav-link:hover{color:var(--t-ac)!important}
+.main-nav .nav-link.active::after{content:"";position:absolute;left:1rem;right:1rem;bottom:4px;height:2px;background:var(--t-ac);box-shadow:0 0 8px var(--t-ac)}
+
+/* bagian-bagian halaman */
+.main-biru{background:linear-gradient(180deg,rgba(7,20,43,.9),rgba(6,13,28,.9));color:var(--t-tx)}
+section.main-biru:first-of-type{background:radial-gradient(ellipse at 80% 30%,rgba(0,212,255,.18),transparent 55%),radial-gradient(ellipse at 8% 90%,rgba(168,85,247,.16),transparent 50%),var(--t-bg2)}
+.main-grey{background:rgba(13,27,51,.72)}
+.main-atas-judul{color:var(--t-a2);font-family:'Orbitron',sans-serif;font-size:.9rem;letter-spacing:3px;text-transform:uppercase}
+section img{filter:drop-shadow(0 0 22px rgba(0,212,255,.25))}
+h2.main-judul::after{border-bottom:0;height:6px;background:linear-gradient(90deg,var(--t-ac),var(--t-a2))}
+.col-md-4 h3,.col-lg-3 h3{color:var(--t-ac)}
+.col-md-4 p a{border-bottom:1px dashed var(--t-bd)}
+.col-md-4 p a:hover,.col-md-4 p :hover{color:var(--t-ac)}
+
+/* tombol dan formulir */
+.btn-warning,button.btn-warning{background:linear-gradient(90deg,var(--t-ac),var(--t-a2))!important;border:0!important;color:#031022!important;font-family:'Orbitron',sans-serif;font-weight:700;font-size:.85rem;letter-spacing:1px;border-radius:10px;padding:.7rem 1.4rem;box-shadow:0 0 18px -4px var(--t-ac);transition:transform .2s,box-shadow .2s}
+.btn-warning:hover{transform:translateY(-2px);box-shadow:0 0 28px -2px var(--t-ac);color:#031022!important}
+.form-control{background:#050c1a;border:1px solid var(--t-bd);color:var(--t-tx);border-radius:10px}
+.form-control:focus{background:#050c1a;color:#fff;border-color:var(--t-ac);box-shadow:0 0 0 .2rem rgba(0,212,255,.2)}
+.form-control::placeholder{color:var(--t-mu)}
+
+/* footer */
+.main-footer-menu.main-biru{background:#040a16;border-top:1px solid var(--t-bd)}
+.main-footer-menu h3{color:var(--t-ac);font-size:1.05rem}
+.main-footer-menu a:hover{color:var(--t-ac)}
+.main-footer-menu iframe{border:1px solid var(--t-bd)!important;border-radius:10px}
+.main-footer-copyright{background:#02060f;color:var(--t-mu);border-top:1px solid var(--t-bd);letter-spacing:1px}
+
+/* halaman lain yang memakai main.css (blog, service, banner, kartu, tabel) */
+.service{background:var(--t-card)}
+.banner:after{background:linear-gradient(135deg,rgba(0,119,200,.45),rgba(124,58,237,.45))}
+.main-blog-info,.main-blog-info a,#blog a{color:var(--t-mu)}
+.main-blog-info a:hover,#blog a:hover{color:var(--t-ac)}
+.card,.list-group-item,.modal-content,.accordion-item{background:var(--t-card);border-color:var(--t-bd);color:var(--t-tx)}
+.table{--bs-table-bg:transparent;--bs-table-color:var(--t-tx);color:var(--t-tx);border-color:var(--t-bd)}
+.text-muted{color:var(--t-mu)!important}
+.bg-white,.bg-light{background:var(--t-card)!important;color:var(--t-tx)}
+.text-dark{color:var(--t-tx)!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
