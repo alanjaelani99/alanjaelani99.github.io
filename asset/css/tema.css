@@ -20,7 +20,7 @@ h3{font-size:1.15rem}
 .main-nav,.navbar.scrolled{background:rgba(6,13,28,.93)!important;backdrop-filter:blur(8px);border-bottom:2px solid var(--t-ac);box-shadow:0 6px 28px -12px var(--t-ac)}
 .main-nav h1,.navbar.scrolled h1{font-size:1.35rem;margin:0;letter-spacing:3px;color:inherit}
 .main-nav h1 a{background:linear-gradient(90deg,var(--t-ac),var(--t-a2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-.main-nav .nav-link,.navbar.scrolled a.nav-link{color:#cfe3ff!important;font-weight:700;letter-spacing:1px;position:relative}
+.main-nav .nav-link,.navbar.scrolled a.nav-link{color:#cfe3ff!important;font-weight:700;font-size:.95rem;letter-spacing:.5px;position:relative}
 .main-nav .nav-link:hover,.main-nav .nav-link.active,.navbar.scrolled a.nav-link:hover{color:var(--t-ac)!important}
 .main-nav .nav-link.active::after{content:"";position:absolute;left:1rem;right:1rem;bottom:4px;height:2px;background:var(--t-ac);box-shadow:0 0 8px var(--t-ac)}
 
@@ -60,3 +60,9 @@ h2.main-judul::after{border-bottom:0;height:6px;background:linear-gradient(90deg
 .bg-white,.bg-light{background:var(--t-card)!important;color:var(--t-tx)}
 .text-dark{color:var(--t-tx)!important}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* tambahan: daftar tautan footer lebih rapi */
+.main-footer-menu li a{display:inline-block;padding:1px 0;transition:color .2s,padding-left .2s}
+.main-footer-menu li a:hover{padding-left:6px}
+.border{border-color:var(--t-bd)!important}
+.main-footer-menu .btn-warning{margin:4px 4px 4px 0}

@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap');
+@media screen{
+body{background:#060d1c;background-image:linear-gradient(rgba(0,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.05) 1px,transparent 1px);background-size:44px 44px;color:#dbe8ff;font-family:'Rajdhani',system-ui,sans-serif;font-weight:500;font-size:1.1rem}
+header{background:linear-gradient(135deg,#0a1830,#0d1b33);border-bottom:2px solid #00d4ff;box-shadow:0 6px 28px -12px #00d4ff}
+header h1{font-family:'Orbitron',sans-serif;color:#00d4ff;letter-spacing:3px}
+.card{background:#0d1b33;border:1px solid #1c3558;box-shadow:0 0 24px -12px #00d4ff;color:#dbe8ff}
+h2{font-family:'Orbitron',sans-serif;font-size:1.25rem;color:#00d4ff}
+input,textarea,select{background:#050c1a;color:#e6f1ff;border:1px solid #1c3558;font-family:inherit;font-size:1rem}
+input:focus,textarea:focus,select:focus{outline:0;border-color:#00d4ff;box-shadow:0 0 0 3px rgba(0,212,255,.2)}
+th,td{border-color:#1c3558}
+th{background:#0a1830;color:#00d4ff}
+button{background:linear-gradient(90deg,#00d4ff,#a855f7);color:#031022;font-family:'Orbitron',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:1px;border-radius:10px}
+.btns{background:rgba(6,13,28,.92);border-top:1px solid #1c3558}
+pre{background:#050c1a;border:1px solid #1c3558;color:#9fe8ff;padding:12px;border-radius:8px;overflow:auto}
+}
