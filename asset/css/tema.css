@@ -66,3 +66,10 @@ h2.main-judul::after{border-bottom:0;height:6px;background:linear-gradient(90deg
 .main-footer-menu li a:hover{padding-left:6px}
 .border{border-color:var(--t-bd)!important}
 .main-footer-menu .btn-warning{margin:4px 4px 4px 0}
+
+/* halaman artikel (blog-detail) */
+[id="blog-detail.html"] .rounded.shadow-lg{background:var(--t-card);border:1px solid var(--t-bd);box-shadow:0 0 28px -12px var(--t-ac)!important;overflow:hidden}
+[id="blog-detail.html"] h1{font-size:clamp(1.3rem,3vw,1.8rem);color:#fff;line-height:1.35}
+[id="blog-detail.html"] p{line-height:1.75}
+.main-author-name{color:var(--t-ac)!important}
+.main-blog-info span{color:var(--t-mu)}
