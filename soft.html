@@ -8,7 +8,30 @@
     <link rel="stylesheet" href="asset/css/bootstrap.min.css">
     <link rel="stylesheet" href="asset/css/main.css">
     <link rel="stylesheet" href="asset/css/tema.css">
-    <header class="navbar sticky-top navbar-expand-sm navbar-dark main-nav">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- Objek bergerak (efek tambahan) -->
+    <style id="fx-style">
+      #fx-layer{position:fixed;top:0;left:0;right:0;bottom:0;z-index:1;pointer-events:none;overflow:hidden}
+      #fx-net{position:absolute;top:0;left:0;width:100%;height:100%}
+      .fx-ico{position:absolute;bottom:-70px;color:#ffc107;opacity:0;animation:fx-naik linear infinite}
+      .fx-ico:nth-of-type(even){color:#4dabf7}
+      @keyframes fx-naik{0%{transform:translate3d(0,0,0) rotate(0deg);opacity:0}10%{opacity:.22}50%{transform:translate3d(34px,-55vh,0) rotate(180deg)}90%{opacity:.22}100%{transform:translate3d(-24px,-115vh,0) rotate(360deg);opacity:0}}
+      @media (prefers-reduced-motion:reduce){.fx-ico{animation:none;opacity:.12;bottom:20%}}
+      @media print{#fx-layer{display:none}}
+    </style>
+    <!-- Objek bergerak -->
+    <div id="fx-layer" aria-hidden="true">
+        <canvas id="fx-net"></canvas>
+        <i class="fx-ico fab fa-linux" style="left:6%;font-size:34px;animation-duration:19s;animation-delay:-0s"></i>
+        <i class="fx-ico fab fa-ubuntu" style="left:17%;font-size:26px;animation-duration:24s;animation-delay:-6s"></i>
+        <i class="fx-ico fas fa-server" style="left:28%;font-size:30px;animation-duration:21s;animation-delay:-12s"></i>
+        <i class="fx-ico fab fa-docker" style="left:40%;font-size:32px;animation-duration:26s;animation-delay:-3s"></i>
+        <i class="fx-ico fas fa-terminal" style="left:52%;font-size:28px;animation-duration:20s;animation-delay:-9s"></i>
+        <i class="fx-ico fas fa-network-wired" style="left:63%;font-size:30px;animation-duration:25s;animation-delay:-15s"></i>
+        <i class="fx-ico fas fa-microchip" style="left:75%;font-size:26px;animation-duration:22s;animation-delay:-1s"></i>
+        <i class="fx-ico fas fa-wifi" style="left:87%;font-size:30px;animation-duration:23s;animation-delay:-8s"></i>
+    </div>
+<header class="navbar sticky-top navbar-expand-sm navbar-dark main-nav">
       <div class="container">
         <h1><a href="">NGULIX_LINUX</a></h1>
         <a class="navbar-brand" href="index.html">
@@ -92,6 +115,16 @@
    <script src="asset/js/bootstrap.bundle.min.js"></script>
    <script src="asset/js/jquery-3.6.0.min.js"></script>
    <script src="asset/js/main.js"></script>
+    <script>
+    (function(){var c=document.getElementById('fx-net');if(!c||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+    var x=c.getContext('2d'),W,H,N=[],D=window.devicePixelRatio||1;
+    function size(){W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);var n=Math.min(60,Math.floor(W*H/26000));while(N.length<n)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5});N.length=n}
+    size();addEventListener('resize',size);
+    (function t(){x.clearRect(0,0,W,H);for(var i=0;i<N.length;i++){var p=N[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+    for(var j=i+1;j<N.length;j++){var q=N[j],dx=p.x-q.x,dy=p.y-q.y,d=dx*dx+dy*dy;if(d<19600){x.strokeStyle='rgba(255,193,7,'+(0.28*(1-d/19600))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+    x.fillStyle='rgba(255,193,7,.55)';x.beginPath();x.arc(p.x,p.y,2.2,0,6.283);x.fill()}
+    requestAnimationFrame(t)})()})();
+    </script>
 </body>
 </html>
 
